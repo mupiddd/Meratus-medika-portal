@@ -1,0 +1,20 @@
+=== SUPABASE POSTGRESQL RLS & STORAGE VERIFICATION ===
+articles                  RLS=ENABLED
+cache                     RLS=ENABLED
+cache_locks               RLS=ENABLED
+facilities                RLS=ENABLED
+failed_jobs               RLS=ENABLED
+job_batches               RLS=ENABLED
+jobs                      RLS=ENABLED
+migrations                RLS=ENABLED
+password_reset_tokens     RLS=ENABLED
+sessions                  RLS=ENABLED
+site_settings             RLS=ENABLED
+study_programs            RLS=ENABLED
+trainings                 RLS=ENABLED
+users                     RLS=ENABLED
+
+Supabase Storage Public Bucket: portal-media
+- https://rnefsjdigitpuogykqie.supabase.co/storage/v1/object/public/portal-media/seed/logo-meratus-medika.png (HTTP 200)
+- https://rnefsjdigitpuogykqie.supabase.co/storage/v1/object/public/portal-media/seed/hero-campus.jpg (HTTP 200)
+- https://rnefsjdigitpuogykqie.supabase.co/storage/v1/object/public/portal-media/seed/lab-clinical.jpg (HTTP 200)
