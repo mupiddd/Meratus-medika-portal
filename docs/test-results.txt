@@ -1,0 +1,24 @@
+PHPUnit 12.5.50 by Sebastian Bergmann and contributors.
+
+Runtime:       PHP 8.5.10
+Configuration: /Users/muhammadridho/Documents/Semester_3/Web Design/VIbecoding/Proyek Akhir/phpunit.xml
+
+Time: 00:00.261, Memory: 54.50 MB
+
+[4mExample (Tests\Feature\Example)[0m
+[32m ✔ [0mThe application returns a successful response
+
+[4mExample (Tests\Unit\Example)[0m
+[32m ✔ [0mThat true is true
+
+[4mPortal Meratus Medika (Tests\Feature\PortalMeratusMedika)[0m
+[32m ✔ [0mPublic portal pages and training filters return ok
+[32m ✔ [0mGuest is redirected to login when accessing admin
+[32m ✔ [0mEditor is forbidden 403 on user management and admin only modules
+[32m ✔ [0mAdmin can manage users with server validation
+[32m ✔ [0mEditor can crud special module trainings with unique slugs and validation
+[32m ✔ [0mEditor can crud articles and view published article publicly
+[32m ✔ [0mAdmin can login and logout via auth routes
+
+[30;42mOK (9 tests, 66 assertions)[0m
+{"tool":"phpunit","result":"passed","tests":9,"passed":9,"assertions":66,"duration_ms":261}

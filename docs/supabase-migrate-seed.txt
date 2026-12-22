@@ -1,0 +1,20 @@
+
+ INFO Preparing database. 
+
+ Creating migration table .. 338.67ms DONE
+
+ INFO Running migrations. 
+
+ 0001_01_01_000000_create_users_table .. 1dt DONE
+ 0001_01_01_000001_create_cache_table .. 1dt DONE
+ 0001_01_01_000002_create_jobs_table .. 1dt DONE
+ 2026_12_22_000001_add_role_to_users_table .. 326.39ms DONE
+ 2026_12_22_000002_create_study_programs_table .. 584.01ms DONE
+ 2026_12_22_000003_create_facilities_table .. 575.63ms DONE
+ 2026_12_22_000004_create_articles_table .. 819.82ms DONE
+ 2026_12_22_000005_create_trainings_table .. 1dt DONE
+ 2026_12_22_000006_create_site_settings_table .. 206.45ms DONE
+
+
+ INFO Seeding database. 
+

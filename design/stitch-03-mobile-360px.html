@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Akademi Keperawatan Meratus Medika — Pelatihan &amp; Sertifikasi</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary": "#ffffff",
+            "tertiary": "#000703",
+            "inverse-on-surface": "#f2f1ee",
+            "surface-container": "#efeeeb",
+            "surface-container-high": "#e9e8e5",
+            "on-tertiary-fixed": "#002113",
+            "on-tertiary-fixed-variant": "#005236",
+            "tertiary-fixed-dim": "#4edea3",
+            "on-primary-container": "#728b88",
+            "tertiary-fixed": "#6ffbbe",
+            "primary": "#000606",
+            "primary-container": "#0a2220",
+            "on-error-container": "#93000a",
+            "surface-container-lowest": "#ffffff",
+            "on-error": "#ffffff",
+            "secondary-container": "#fdd896",
+            "secondary-fixed": "#ffdea7",
+            "surface-bright": "#faf9f6",
+            "surface-variant": "#e3e2e0",
+            "tertiary-container": "#002416",
+            "on-primary": "#ffffff",
+            "secondary": "#755a25",
+            "primary-fixed": "#cee8e4",
+            "surface-container-low": "#f4f3f1",
+            "background": "#faf9f6",
+            "on-secondary-container": "#785c27",
+            "surface-container-highest": "#e3e2e0",
+            "on-background": "#1a1c1a",
+            "on-secondary-fixed-variant": "#5b430e",
+            "surface-dim": "#dbdad7",
+            "on-tertiary": "#ffffff",
+            "outline": "#727877",
+            "on-tertiary-container": "#009969",
+            "surface-tint": "#4b6360",
+            "error-container": "#ffdad6",
+            "inverse-primary": "#b2ccc8",
+            "inverse-surface": "#2f312f",
+            "primary-fixed-dim": "#b2ccc8",
+            "on-primary-fixed": "#071f1d",
+            "surface": "#faf9f6",
+            "error": "#ba1a1a",
+            "outline-variant": "#c1c8c6",
+            "secondary-fixed-dim": "#e6c182",
+            "on-surface": "#1a1c1a",
+            "on-secondary-fixed": "#271900",
+            "on-surface-variant": "#424847",
+            "on-primary-fixed-variant": "#344b49"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2.5rem",
+            "space-xs": "0.25rem",
+            "space-lg": "1.5rem",
+            "gutter": "1.5rem",
+            "space-md": "1rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Cormorant Garamond"],
+            "display-lg": ["Cormorant Garamond"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Cormorant Garamond"],
+            "headline-lg-mobile": ["Cormorant Garamond"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Cormorant Garamond"],
+            "headline-sm": ["Cormorant Garamond"],
+            "body-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased overflow-x-hidden">
+<!-- Compact Sticky Mobile Header -->
+<header class="sticky top-0 w-full z-50 bg-surface/85 backdrop-blur-md shadow-sm">
+<div class="max-w-md mx-auto px-4 py-3 flex items-center justify-between">
+<a class="flex items-center gap-2.5 active:scale-95 transition-transform duration-200" href="#beranda">
+<div class="w-9 h-9 rounded-lg bg-primary-container text-on-primary flex items-center justify-center border border-secondary-fixed-dim/50">
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight">MM</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg font-extrabold tracking-tight text-primary leading-none">MERATUS MEDIKA</span>
+<span class="font-label-sm text-label-sm text-secondary mt-0.5 leading-none">Akademi Keperawatan</span>
+</div>
+</a>
+<button aria-label="Buka Menu" class="w-10 h-10 rounded-full bg-surface-container-lowest border border-secondary-fixed-dim/40 flex items-center justify-center text-primary active:scale-95 transition-all duration-200" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined text-primary">menu</span>
+</button>
+</div>
+<!-- Mobile Navigation Drawer -->
+<nav class="hidden bg-surface-container-lowest/95 backdrop-blur-md px-4 pb-5 pt-2 shadow-md" id="mobile-menu">
+<ul class="flex flex-col gap-1">
+<li><a class="block py-2.5 px-3 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" href="#beranda">Beranda</a></li>
+<li><a class="block py-2.5 px-3 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" href="#profil">Profil</a></li>
+<li><a class="block py-2.5 px-3 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" href="#program-studi">Program Studi</a></li>
+<li><a class="block py-2.5 px-3 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" href="#fasilitas">Fasilitas</a></li>
+<li><a class="block py-2.5 px-3 rounded-lg font-label-lg text-label-lg text-primary bg-surface-container-low border-l-2 border-secondary" href="#jadwal-pelatihan">Pelatihan &amp; Sertifikasi</a></li>
+<li><a class="block py-2.5 px-3 rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-primary hover:bg-surface-container-low transition-colors" href="#berita">Berita</a></li>
+</ul>
+<div class="mt-4 pt-3 border-t border-secondary-fixed-dim/30 flex flex-col gap-2">
+<a class="w-full py-2.5 px-4 rounded-full bg-primary-container text-on-primary text-center font-label-lg text-label-lg" href="#jadwal-pelatihan">Jadwal Pelatihan</a>
+<a class="w-full py-2.5 px-4 rounded-full bg-surface-container-lowest border border-secondary-fixed-dim text-primary text-center font-label-lg text-label-lg" href="#portal">Portal Admin</a>
+</div>
+</nav>
+</header>
+<main class="max-w-md mx-auto px-4 pb-12">
+<!-- 1. Hero Section -->
+<section class="pt-6 pb-10 flex flex-col gap-5" id="beranda">
+<div class="inline-flex items-center gap-2 self-start px-3 py-1.5 rounded-full bg-surface-container-lowest border border-secondary-fixed-dim/60">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+<span class="font-label-sm text-label-sm text-primary tracking-wider">AKADEMI KEPERAWATAN MERATUS MEDIKA • TERAKREDITASI</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile text-primary">
+        Mencetak Tenaga Kesehatan Unggul, Modern &amp; Berkelas Global
+      </h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Pendidikan vokasi keperawatan dan pelatihan sertifikasi klinis berstandar internasional dengan fasilitas laboratorium terpadu.
+      </p>
+<div class="flex flex-col gap-3 pt-1">
+<a class="w-full py-3.5 px-6 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg text-center flex items-center justify-center gap-2 active:scale-95 transition-transform duration-200" href="#jadwal-pelatihan">
+<span>Jelajahi Pelatihan &amp; Sertifikasi</span>
+<span class="material-symbols-outlined text-on-primary text-base">arrow_forward</span>
+</a>
+<a class="w-full py-3.5 px-6 rounded-full bg-surface-container-lowest border border-secondary-fixed-dim text-primary font-label-lg text-label-lg text-center hover:bg-surface-container-low active:scale-95 transition-all duration-200" href="#program-studi">
+          Lihat Program Studi
+        </a>
+</div>
+<!-- Hero Image Card -->
+<div class="relative mt-2 rounded-xl overflow-hidden border border-secondary-fixed-dim/50 bg-surface-container-lowest">
+<img class="w-full h-56 object-cover" data-alt="A bright, modern clinical nursing simulation laboratory in Indonesia featuring diverse young nursing students in crisp white and deep emerald scrubs practicing with high-tech medical mannequins. Warm natural daylight streams through tall minimalist windows, highlighting clean alabaster surfaces and subtle champagne gold architectural accents. Editorial luxury healthcare photography, serene and professional mood." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDym4I58AI1aEY_bmcCVC_fSq9qszjQ0xJYAXPUJ943cR9mVvfNOHJNcaQL5NBHR9VC4MfqrpopHw_-XIVsYg2Oz98n4geokfvhHpslTZLfb11mvnYXXJLtkRWjSJygn5FdII2c6fd1SIL1x-9WPwY1r7liHdDjzMarIhLqvTqeeB3i3WrQY-vDDPl6p98Fm-lqBkqgf5wn8dZJO1jmkakMCWIbd_0Yp749dW5sTP9t5p1XKgyR1SYcCO2H6zr98Xw"/>
+<div class="absolute bottom-3 left-3 right-3">
+<div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-surface-container-lowest/90 backdrop-blur-md border border-secondary-fixed-dim/60 shadow-sm">
+<span class="w-2 h-2 rounded-full bg-on-tertiary-container animate-pulse"></span>
+<span class="font-label-md text-label-md text-on-tertiary-fixed-variant">BTCLS Batch IV • Pendaftaran Dibuka</span>
+</div>
+</div>
+</div>
+<!-- Compact 3-Column Stat Pills (Zero Overflow on 360px) -->
+<div class="grid grid-cols-3 gap-2 pt-1">
+<div class="bg-surface-container-lowest border border-secondary-fixed-dim/40 rounded-xl p-2.5 text-center flex flex-col items-center justify-center">
+<span class="font-headline-sm text-headline-sm text-primary leading-tight">6</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant leading-tight mt-0.5">Program Studi</span>
+</div>
+<div class="bg-surface-container-lowest border border-secondary-fixed-dim/40 rounded-xl p-2.5 text-center flex flex-col items-center justify-center">
+<span class="font-headline-sm text-headline-sm text-primary leading-tight">4</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant leading-tight mt-0.5">Lab Terpadu</span>
+</div>
+<div class="bg-surface-container-lowest border border-secondary-fixed-dim/40 rounded-xl p-2.5 text-center flex flex-col items-center justify-center">
+<span class="font-headline-sm text-headline-sm text-primary leading-tight">15+</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant leading-tight mt-0.5">Sertifikasi Aktif</span>
+</div>
+</div>
+</section>
+<!-- 2. Jadwal Pelatihan & Sertifikasi Kompetensi -->
+<section class="py-8 flex flex-col gap-5 border-t border-secondary-fixed-dim/30" id="jadwal-pelatihan">
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-secondary">PROGRAM SERTIFIKASI KLINIS</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">
+          Jadwal Pelatihan &amp; Sertifikasi Kompetensi
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Tingkatkan kompetensi klinis dengan sertifikasi resmi terakreditasi nasional.
+        </p>
+</div>
+<!-- Stacked Training Cards -->
+<div class="flex flex-col gap-5">
+<!-- Card 1: BTCLS -->
+<article class="bg-surface-container-lowest rounded-xl border border-secondary-fixed-dim/40 overflow-hidden flex flex-col">
+<div class="relative">
+<img class="w-full h-44 object-cover" data-alt="Emergency trauma and cardiac life support training session in a sleek, minimalist medical simulation room. Young Indonesian healthcare trainees in tailored emerald scrubs performing CPR and airway management on an advanced mannequin. Soft diffused daylight, warm alabaster walls, brushed champagne gold details, editorial healthcare aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj70eN6hZfPSF9PFw2WtzGBxWMlSnhIzfp1cPTrQuZuH0TgzBybRZb5PkVR2NjdIzZjxDTNaNZ0N6eFsO3mC3NRyzO0dSuKvHMskWJJk_WdXWDZgWFGvJ82J1RhEE8eS1iC3K28GyaE5O1xOOuX9WHwuS4A6SIPo9reF2QeSejG9wTunMNEFGThwhxA_N-xoUhAsdiyyrILg3tE1MJYhAsK-MzZyV_s457jqYA60eALapWKuTfnKxA77erwq5V9Z8"/>
+<div class="absolute top-3 left-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed/90 backdrop-blur-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed-variant">Offline</span>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div>
+<span class="font-label-sm text-label-sm text-secondary">KEGAWATDARURATAN</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-0.5">Basic Trauma &amp; Cardiac Life Support (BTCLS)</h3>
+</div>
+<div class="flex flex-col gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-base">calendar_today</span>
+<span>12 – 16 Mei 2025</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-base">group</span>
+<span>Sisa Kuota: <strong class="text-primary">8 Peserta</strong></span>
+</div>
+</div>
+<div class="pt-3 border-t border-secondary-fixed-dim/25 flex items-center justify-between gap-3">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Biaya Pelatihan</span>
+<span class="font-title-md text-title-md text-primary">Rp 2.450.000</span>
+</div>
+<button class="px-4 py-2.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md active:scale-95 transition-transform" type="button">
+                Detail Jadwal
+              </button>
+</div>
+</div>
+</article>
+<!-- Card 2: PPI Dasar -->
+<article class="bg-surface-container-lowest rounded-xl border border-secondary-fixed-dim/40 overflow-hidden flex flex-col">
+<div class="relative">
+<img class="w-full h-44 object-cover" data-alt="Clean minimalist clinical seminar and infection control workshop with young Indonesian nursing students wearing crisp white lab coats and stethoscopes, reviewing digital tablets in a sunlit alabaster classroom with subtle champagne gold accents. High-key editorial lighting, modern healthcare luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmTAwBXWebejGQKBTTVzPffd6bXjWWC3HLr2n8uNee3Pb8LlMcOTAzIwFzCGYPzLY8dMuO3OrfgvbKENBna7gaj8h2asuoCbqRo_1LZSyV4saXY_9QJECHCwCeMys4HOO4LZjW6ChLgDwqVObE7aZE3LOHBs2Z1gFhnd3asRLzdNB5DyyDFVA_PUI_g_wThrT0logUWYJo8ANPwIQMwAdUfkG-bCjhs1ID_L8EBijA3-WSZIaT4Ako9CW7HjvMYPo"/>
+<div class="absolute top-3 left-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed/90 backdrop-blur-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed-variant">Hybrid</span>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div>
+<span class="font-label-sm text-label-sm text-secondary">KESELAMATAN PASIEN</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-0.5">Pencegahan &amp; Pengendalian Infeksi (PPI Dasar)</h3>
+</div>
+<div class="flex flex-col gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-base">calendar_today</span>
+<span>22 – 24 Mei 2025</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-base">group</span>
+<span>Sisa Kuota: <strong class="text-primary">14 Peserta</strong></span>
+</div>
+</div>
+<div class="pt-3 border-t border-secondary-fixed-dim/25 flex items-center justify-between gap-3">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Biaya Pelatihan</span>
+<span class="font-title-md text-title-md text-on-tertiary-fixed-variant">Gratis (Mahasiswa)</span>
+</div>
+<button class="px-4 py-2.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md active:scale-95 transition-transform" type="button">
+                Detail Jadwal
+              </button>
+</div>
+</div>
+</article>
+<!-- Card 3: Keperawatan Intensif -->
+<article class="bg-surface-container-lowest rounded-xl border border-secondary-fixed-dim/40 overflow-hidden flex flex-col">
+<div class="relative">
+<img class="w-full h-44 object-cover" data-alt="Modern intensive care unit simulation lab with glowing patient monitors and sleek medical equipment. Indonesian nursing specialist in deep obsidian emerald scrubs checking ICU ventilator settings. Warm alabaster and champagne gold interior details, serene editorial healthcare photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHqmC7LBWNspJXF6btPxHu8RVvTvYIq_aLmvAj4N_XTwopLLTq1OJv-ixFEUkrh1ozp-2LszdkBJGqFF-2w9yfewbtwmKYyC0a5kJGfjWFG46Rn9m5axH2Cnn4Ro9BH93bS_5X3BW_5hQeLy6oeWMo2L4YvNq0QeRnZaJwwCwcp-VbUetlivc9viuzE-Mk6MCTMp0Eg2OalVp6yx_ztvPGPLOLw9nHEKlaZOMxVgkz23ej3NifDU1W5DlK1GOmSas"/>
+<div class="absolute top-3 left-3 inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed/90 backdrop-blur-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-on-tertiary-container"></span>
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed-variant">Offline</span>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-3">
+<div>
+<span class="font-label-sm text-label-sm text-secondary">PERAWATAN KRITIS</span>
+<h3 class="font-headline-sm text-headline-sm text-primary mt-0.5">Pelatihan Keperawatan Intensif (ICU Dasar)</h3>
+</div>
+<div class="flex flex-col gap-1.5 text-on-surface-variant font-body-sm text-body-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-base">calendar_today</span>
+<span>2 – 7 Juni 2025</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-base">group</span>
+<span>Sisa Kuota: <strong class="text-primary">5 Peserta</strong></span>
+</div>
+</div>
+<div class="pt-3 border-t border-secondary-fixed-dim/25 flex items-center justify-between gap-3">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Biaya Pelatihan</span>
+<span class="font-title-md text-title-md text-primary">Rp 3.100.000</span>
+</div>
+<button class="px-4 py-2.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md active:scale-95 transition-transform" type="button">
+                Detail Jadwal
+              </button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- 3. Program Studi Unggulan -->
+<section class="py-8 flex flex-col gap-5 border-t border-secondary-fixed-dim/30" id="program-studi">
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-secondary">AKADEMIK &amp; VOKASI</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">
+          Program Studi Unggulan
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Kurikulum berbasis kompetensi klinis dan teknologi kesehatan terkini.
+        </p>
+</div>
+<div class="flex flex-col gap-3">
+<!-- D3 Keperawatan -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-secondary-fixed-dim/40 flex items-start gap-3.5">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low border border-secondary-fixed-dim/40 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">medical_services</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-title-md text-title-md text-primary">D3 Keperawatan</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Pendidikan vokasi perawat terampil dengan fokus asuhan keperawatan holistik.</p>
+</div>
+</div>
+<!-- D3 Gizi -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-secondary-fixed-dim/40 flex items-start gap-3.5">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low border border-secondary-fixed-dim/40 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">nutrition</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-title-md text-title-md text-primary">D3 Gizi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mencetak ahli madya gizi klinis dan penyelenggaraan makanan rumah sakit.</p>
+</div>
+</div>
+<!-- D3 Kesehatan Lingkungan -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-secondary-fixed-dim/40 flex items-start gap-3.5">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low border border-secondary-fixed-dim/40 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">eco</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-title-md text-title-md text-primary">D3 Kesehatan Lingkungan</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Kompetensi sanitasi fasilitas kesehatan, pengelolaan limbah, dan kualitas udara.</p>
+</div>
+</div>
+<!-- D3 Anestesi -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-secondary-fixed-dim/40 flex items-start gap-3.5">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low border border-secondary-fixed-dim/40 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">vaccines</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-title-md text-title-md text-primary">D3 Anestesi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Penata anestesi profesional untuk pelayanan kamar operasi dan kegawatdaruratan.</p>
+</div>
+</div>
+<!-- D4 Keperawatan -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-secondary-fixed-dim/40 flex items-start gap-3.5">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low border border-secondary-fixed-dim/40 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">stethoscope</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-title-md text-title-md text-primary">D4 Keperawatan</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sarjana terapan keperawatan dengan spesialisasi keperawatan kritis dan manajemen klinis.</p>
+</div>
+</div>
+<!-- D4 Gizi -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-secondary-fixed-dim/40 flex items-start gap-3.5">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low border border-secondary-fixed-dim/40 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary">restaurant</span>
+</div>
+<div class="flex flex-col gap-1">
+<h3 class="font-title-md text-title-md text-primary">D4 Gizi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Sarjana terapan gizi dan dietetika berstandar rumah sakit rujukan nasional.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Laboratorium Terpadu Berstandar Klinis -->
+<section class="py-8 flex flex-col gap-5 border-t border-secondary-fixed-dim/30" id="fasilitas">
+<div class="flex flex-col gap-1.5">
+<span class="font-label-md text-label-md text-secondary">FASILITAS PRAKTIKUM</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile text-primary">
+          Laboratorium Terpadu Berstandar Klinis
+        </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+          Simulasi praktik nyata dengan peralatan medis mutakhir.
+        </p>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Lab 1 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-secondary-fixed-dim/40 flex items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed/50 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant text-lg">bed</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-primary">Laboratorium Keperawatan Dasar</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Simulasi bangsal &amp; OSCE center</p>
+</div>
+</div>
+</div>
+<!-- Lab 2 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-secondary-fixed-dim/40 flex items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed/50 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant text-lg">science</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-primary">Laboratorium Dietetik</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Analisis nutrisi &amp; dapur klinis</p>
+</div>
+</div>
+</div>
+<!-- Lab 3 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-secondary-fixed-dim/40 flex items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed/50 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant text-lg">monitor_heart</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-primary">Laboratorium Kamar Operasi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Simulasi bedah &amp; mesin anestesi</p>
+</div>
+</div>
+</div>
+<!-- Lab 4 -->
+<div class="bg-surface-container-lowest p-4 rounded-xl border border-secondary-fixed-dim/40 flex items-center justify-between gap-3">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-full bg-tertiary-fixed/50 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-on-tertiary-fixed-variant text-lg">air</span>
+</div>
+<div>
+<h3 class="font-title-md text-title-md text-primary">Laboratorium Penyehatan Udara &amp; Kebisingan</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Uji kualitas lingkungan &amp; higiene</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 5. Dark Obsidian Emerald Mobile Footer -->
+<footer class="w-full bg-primary-container text-on-primary border-t border-secondary-fixed-dim/30">
+<div class="max-w-md mx-auto px-4 py-10 flex flex-col gap-8">
+<!-- Brand -->
+<div class="flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest/10 border border-secondary-fixed-dim/50 flex items-center justify-center">
+<span class="font-headline-sm text-headline-sm text-on-primary font-bold">MM</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-on-primary leading-none">MERATUS MEDIKA</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed-dim mt-1 leading-none">Akademi Keperawatan</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-inverse-primary">
+          Jl. Meratus Medika No. 88, Banjarbaru, Kalimantan Selatan 70714
+        </p>
+<p class="font-body-sm text-body-sm text-inverse-primary">
+          Telp: (0511) 478-9021 • info@meratusmedika.ac.id
+        </p>
+</div>
+<!-- Stacked Navigation Links -->
+<div class="grid grid-cols-2 gap-3 pt-4 border-t border-on-primary/15">
+<a class="font-body-sm text-body-sm text-inverse-primary hover:text-secondary-fixed transition-colors" href="#beranda">Beranda</a>
+<a class="font-body-sm text-body-sm text-inverse-primary hover:text-secondary-fixed transition-colors" href="#profil">Profil</a>
+<a class="font-body-sm text-body-sm text-inverse-primary hover:text-secondary-fixed transition-colors" href="#program-studi">Program Studi</a>
+<a class="font-body-sm text-body-sm text-inverse-primary hover:text-secondary-fixed transition-colors" href="#fasilitas">Fasilitas</a>
+<a class="font-body-sm text-body-sm text-inverse-primary hover:text-secondary-fixed transition-colors" href="#jadwal-pelatihan">Pelatihan &amp; Sertifikasi</a>
+<a class="font-body-sm text-body-sm text-inverse-primary hover:text-secondary-fixed transition-colors" href="#berita">Berita</a>
+<a class="font-body-sm text-body-sm text-inverse-primary hover:text-secondary-fixed transition-colors" href="#privasi">Kebijakan Privasi</a>
+<a class="font-body-sm text-body-sm text-inverse-primary hover:text-secondary-fixed transition-colors" href="#syarat">Syarat &amp; Ketentuan</a>
+</div>
+<!-- Copyright -->
+<div class="pt-4 border-t border-on-primary/15">
+<p class="font-body-sm text-body-sm text-on-primary-container">
+          © 2025 Akademi Keperawatan Meratus Medika. Hak Cipta Dilindungi.
+        </p>
+</div>
+</div>
+</footer>
+<script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+  </script>
+</body></html>

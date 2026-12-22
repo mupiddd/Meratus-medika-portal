@@ -1,0 +1,81 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+    --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+
+    --color-obsidian: #0A2220;
+    --color-obsidian-soft: #123330;
+    --color-gold: #C6A467;
+    --color-gold-soft: #F4EBD7;
+    --color-mint: #10B981;
+    --color-mint-soft: #E6F4F1;
+    --color-alabaster: #FAF9F6;
+    --color-ink: #132A27;
+    --color-muted: #526562;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        background-color: #FAF9F6;
+        color: #132A27;
+    }
+
+    body {
+        font-family: var(--font-sans);
+        background-color: #FAF9F6;
+        color: #132A27;
+        overflow-x: clip;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .font-editorial {
+        font-family: var(--font-serif);
+    }
+
+    :focus-visible {
+        outline: 2px solid #C6A467;
+        outline-offset: 2px;
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+.nav-link-active {
+    color: #0A2220;
+    font-weight: 600;
+    position: relative;
+}
+
+.nav-link-active::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -4px;
+    height: 2px;
+    background-color: #C6A467;
+    border-radius: 9999px;
+}
+
+.table-scroll-region {
+    overflow-x: auto;
+    max-inline-size: 100%;
+    container-type: inline-size;
+}

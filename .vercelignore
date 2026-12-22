@@ -1,0 +1,9 @@
+/vendor
+/node_modules
+/design
+/docs
+/tests
+/database/database.sqlite
+/.git
+/.env
+Soal UAS WEB 3E.docx
